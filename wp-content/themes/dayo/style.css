@@ -1,0 +1,15 @@
+/*
+Theme Name: Dayo Dental
+Theme URI: http://euphern.com/
+Author: Ram Prawesh Kumar
+Author URI: http://euphern.com/
+Description: This Theme is integrated in CI and maximum page and posts use custom function of CI.
+Version: 1.0
+License: GNU General Public License v2 or later
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+
+
+.cancun-d .bluetable.full.samplpackpric tr td:first-child{color: #494948; font-size: 16px; font-weight:400;} .cancun-d .bluetable.full tr td.rev-bg{background: #e6e7e8; color: #000;} .cancun-d .bluetable.full tr td.promo-link { text-align: center !important; background: red; color:#fff !important; font-size: 25px !important; line-height: 35px !important;} .cancun-d .bluetable.full tr td.promo-link a {color:#fff;} @media only screen and (max-width: 767px) and (min-width: 300px){.cancun-d .bluetable.full tr td.promo-link{font-size: 20px !important; line-height: 30px !important; } .cancun-d.dentureimplants iframe{width: 100%;} .cancun-d.dentureimplants .size-full{width: 100%; height: auto;} .cancun-d .bluetable.full td {font-size: 17px; line-height: 21px;} .cancun-d .bluetable.samplpackpric td, .cancun-d .bluetable.full.samplpackpric tr td:first-child{width: 50%;} .cancun-d .bluetable.samplpackpric tr td img{width: 100%; height: auto;} .cancun-d .bluetable.samplpackpric td ul li {font-size: 17px; line-height: 24px;} .cancun-d .table-mob-wrap { max-width: 100%; overflow: auto;} .cancun-d .table-container-wrap{width: 600px;}} .cancun-d .bluetable.full tr td:first-child{font-size: 17px; line-height:21px;} .cancun-d .bluetable tr.bluer td{font-size: 17px !important;}

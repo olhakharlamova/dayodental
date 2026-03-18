@@ -1,0 +1,172 @@
+.gallery .images .image {
+  position: relative;
+  width: 100%;
+  padding-bottom: 79%;
+  height: 0;
+  overflow: hidden;
+  display: none;
+  border-radius: 3px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+}
+
+.gallery .images .image.active {
+  display: block;
+}
+
+.gallery .images .image .content {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: center no-repeat;
+  background-size: cover;
+}
+.gallery .images {
+    display: inline-block;
+    margin: 4px 2% 0 0;
+    padding: 0;
+    width: 63%;
+}
+.gallery .thumbs {
+  margin-top: 0px;
+  display: inline-table;
+  width: 34%;
+  text-align: left;
+  float: right;
+}
+
+@media (max-width: 768px) {
+  .gallery .thumbs {
+    height: 80px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    width: 100%;
+  }
+
+  .gallery .images{
+  width: 100%;
+  display: inline-block;
+}
+}
+
+.gallery .thumbs .thumb {
+  box-sizing: border-box;
+  background: center no-repeat;
+  background-size: cover;
+  display: inline-block;
+  position: relative;
+  margin: 4px;
+  border: 3px solid transparent;
+  width: 125px;
+  height: 125px;
+  cursor: pointer;
+}
+
+.gallery .thumbs .thumb:before {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 0px solid transparent;
+  position: absolute;
+  left: 45px;
+  top: -8px;
+}
+
+@media (max-width: 768px) {
+  .gallery .thumbs .thumb {
+    width: 65px;
+    height: 65px;
+  }
+
+  .gallery .thumbs .thumb:before {
+    left: 25px;
+  }
+}
+
+.gallery .thumbs .thumb.active {
+  border-color: silver;
+}
+
+.gallery .thumbs .thumb.active:before {
+  border-bottom-color: silver;
+}
+#mydiv {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    left: 100px;
+    top: 100px;
+    position: absolute;
+    opacity: 0.5;
+    z-index: 200;
+}
+#mydiv-container {
+    margin-left: auto;
+    margin-right: auto;
+}
+#mydiv-content {
+    width: 70%;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #6089F7;
+}
+a {
+    color: #5874BF;
+    text-decoration: none;
+}
+a:hover {
+    color: #112763;
+}
+
+
+
+
+@media only screen and (min-width:981px) and (max-width: 1024px) { 
+
+.gallery .thumbs .thumb{
+  width: 110px;
+  height: 110px;
+}
+}
+
+@media only screen and (min-width:768px) and (max-width: 980px) { 
+
+  .gallery .images{
+    width: 63%;
+  }
+
+  .gallery .thumbs{
+    width: 35%;
+  }
+
+.gallery .thumbs .thumb{
+  width: 110px;
+  height: 110px;
+}
+
+}
+@media only screen and (min-width:960px) and (max-width: 980px) { 
+
+.gallery .images{
+  width: 60%;
+}
+.gallery .thumbs .thumb{
+  width: 137px;
+  height: 137px;
+}
+}
+
+@media only screen and (min-width:480px) and (max-width: 640px) { 
+.gallery .thumbs .thumb {
+    height: 63px;
+    width: 63px;
+}
+}
+
+@media only screen and (min-width:300px) and (max-width: 479px) { 
+.gallery .thumbs .thumb {
+    height: 85px;
+    width: 85px;
+}
+}
